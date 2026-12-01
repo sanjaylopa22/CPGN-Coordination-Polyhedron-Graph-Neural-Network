@@ -170,12 +170,14 @@ python cpgn_ablation_jarvis.py --variants E1,E2,E3   # the appendix topology tab
 
 **python cpgn_ablation_table.py --results ablation_results --decimals 3 --ef-decimals 4**
 
-
 python cpgn_ablation_mp.py --params-only
 python cpgn_ablation_mp.py                           # same for MP
 python cpgn_ablation_mp.py --variants A --seeds 42
 
 python cpgn_ablation_table.py --results ablation_results --decimals 3 --ef-decimals 4
+
+python cpgn_cutoff_sweep.py --cutoffs 4 6 8 10 12 --seeds 42 43 44
+
 ---
 
 ## Key Design Decisions
